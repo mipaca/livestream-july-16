@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "livestreammod",
+  "version": "${version}",
+  "name": "LivestreamMod",
+  "description": "TODO: describe LivestreamMod",
+  "authors": ["Mike Burrows"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/livestreammod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.livestreammod.LivestreamModMod"],
+    "client": ["com.livestreammod.client.LivestreamModClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
